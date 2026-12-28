@@ -1,0 +1,704 @@
+[
+  {
+    "id": 1,
+    "title": "The Hunt for Red October",
+    "author": "Tom Clancy",
+    "category": "Laut Dalam",
+    "summary": "Kapten kapal selam nuklir Soviet, Marko Ramius, mengemudikan kapal selam paling senyap di dunia, Red October, menuju pantai Amerika untuk membelot. Di bawah samudra Atlantik yang gelap, permainan kucing-kucingan akustik dan sonar menentukan nasib dua negara adidaya.",
+    "chapters": [
+      {
+        "title": "Keberangkatan dari Murmansk",
+        "summary": "Ramius memimpin Red October berlayar dengan penggerak magnetohidrodinamika yang nyaris tak terdeteksi sonar biasa.",
+        "takeaway": "Keheningan di laut dalam adalah senjata sekaligus perisai paling mematikan."
+      },
+      {
+        "title": "Sinyal Akustik Misterius",
+        "summary": "Analis CIA Jack Ryan dan ahli sonar Jonesy menangkap anomali suara ritmis di dasar samudra yang semula dikira gempa tektonik.",
+        "takeaway": "Ketelitian membaca pola kecil mampu mengungkap ancaman raksasa."
+      },
+      {
+        "title": "Perburuan Armada Utara",
+        "summary": "Hampir seluruh armada Soviet dikerahkan untuk menenggelamkan Red October sebelum mencapai perairan barat.",
+        "takeaway": "Tekanan ekstrem menguji ketenangan pemimpin di ruang sempit."
+      },
+      {
+        "title": "Jebakan di Ngarai Bawah Laut",
+        "summary": "Ramius melaju melewati palung karang sempit hanya dengan peta kedalaman dan hitung waktu, menipu kapal pemburu di belakangnya.",
+        "takeaway": "Mengenal medan gelap memberi keunggulan atas lawan yang lebih besar."
+      },
+      {
+        "title": "Sabotase di Ruang Rudal",
+        "summary": "Seorang agen penyusup di dalam kapal mencoba meledakkan kapal tepat saat evakuasi kru berlangsung.",
+        "takeaway": "Ancaman terbesar sering kali bersembunyi tepat di dekat kita."
+      },
+      {
+        "title": "Pelabuhan Terakhir di Sungai",
+        "summary": "Dengan manuver senyap terakhir, Red October selamat dan membuktikan keberanian strategi tanpa menembakkan satu pun hulu ledak.",
+        "takeaway": "Kemenangan sejati lahir dari kecerdasan, bukan sekadar kekuatan."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Shadow Divers",
+    "author": "Robert Kurson",
+    "category": "Laut Dalam",
+    "summary": "Kisah nyata dua penyelam laut dalam yang menemukan bangkai kapal selam U-Boat Jerman tak dikenal di kedalaman 70 meter lepas pantai New Jersey. Demi mengungkap identitas kapal misterius itu, mereka mempertaruhkan nyawa melawan narkosis nitrogen dan kegelapan abisal.",
+    "chapters": [
+      {
+        "title": "Bangkai di Dasar Atlantik",
+        "summary": "John Chatterton dan Richie Kohler menemukan lambung baja misterius yang tak tercatat di arsip angkatan laut mana pun.",
+        "takeaway": "Rasa ingin tahu mendorong manusia menembus batas yang dianggap mustahil."
+      },
+      {
+        "title": "Risiko Narkosis dan Dekompresi",
+        "summary": "Di kedalaman ekstrem, udara biasa menjadi racun halusinogen dan satu kesalahan naik ke permukaan berakibat fatal.",
+        "takeaway": "Disiplin prosedur adalah garis tipis antara hidup dan mati."
+      },
+      {
+        "title": "Harga Sebuah Obsesi",
+        "summary": "Beberapa penyelam gugur di lorong sempit bangkai kapal, memaksa kru mempertanyakan batas tekad mereka.",
+        "takeaway": "Keberanian sejati selalu disertai penghormatan pada bahaya."
+      },
+      {
+        "title": "Petunjuk dari Plat Mesin",
+        "summary": "Sebuah pelat kuningan berkarat yang diambil dari ruang mesin membuka jalan menuju arsip militer di Jerman.",
+        "takeaway": "Bukti kecil yang dijaga baik dapat menulis ulang sejarah."
+      },
+      {
+        "title": "Misteri U-869 Terkuak",
+        "summary": "Penyelidikan lintas benua akhirnya mengidentifikasi kapal itu sebagai U-869 yang puluhan tahun dikira tenggelam di Gibraltar.",
+        "takeaway": "Kebenaran menuntut kesabaran menggabungkan potongan fakta."
+      },
+      {
+        "title": "Penghormatan bagi Para Pelaut",
+        "summary": "Identitas kru dikembalikan kepada keluarga mereka, menutup misteri samudra dengan rasa hormat yang mendalam.",
+        "takeaway": "Eksplorasi paling bermakna adalah yang mengembalikan nilai kemanusiaan."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Into the Drowning Deep",
+    "author": "Mira Grant",
+    "category": "Horor Laut",
+    "summary": "Tujuh tahun setelah kapal ekspedisi Atargatis lenyap di Palung Mariana dengan rekaman terakhir penuh teror, kapal riset Melusine kembali ke titik yang sama. Para ilmuwan segera menyadari bahwa makhluk predator laut dalam yang mereka anggap mitos ternyata nyata dan sangat cerdas.",
+    "chapters": [
+      {
+        "title": "Rekaman Terakhir Atargatis",
+        "summary": "Video temuan menunjukkan sesuatu yang memanjat lambung kapal di tengah malam sebelum semua sinyal terputus.",
+        "takeaway": "Laut dalam menyimpan rahasia yang belum pernah disentuh cahaya."
+      },
+      {
+        "title": "Berlayar ke Palung Mariana",
+        "summary": "Tim ahli biologi laut, akustik, dan penyelam kapal selam berkumpul dengan agenda dan ketakutan masing-masing.",
+        "takeaway": "Kolaborasi ilmu pengetahuan tetap rapuh bila ambisi mengalahkan kewaspadaan."
+      },
+      {
+        "title": "Nyanyian Sonar di Kedalaman",
+        "summary": "Hidrofon menangkap frekuensi suara kompleks yang meniru percakapan manusia untuk memancing mangsa.",
+        "takeaway": "Di wilayah predator, suara bisa menjadi jebakan."
+      },
+      {
+        "title": "Turun dengan Kapal Selam Mini",
+        "summary": "Penyelaman pertama memperlihatkan siluet makhluk bioluminesens yang mengamati balik dari balik kaca tebal.",
+        "takeaway": "Saat kita menatap jurang gelap, jurang itu mungkin sedang menatap kita."
+      },
+      {
+        "title": "Pengepungan di Geladak",
+        "summary": "Makhluk-makhluk itu memanfaatkan badai dan arus malam untuk menyerang sistem kapal dari bawah permukaan.",
+        "takeaway": "Bertahan hidup menuntut adaptasi cepat saat rencana hancur."
+      },
+      {
+        "title": "Keluar dari Palung",
+        "summary": "Hanya segelintir penyintas berhasil melarikan diri sambil membawa bukti tak terbantahkan tentang ekosistem gelap samudra.",
+        "takeaway": "Tidak semua misteri alam dirancang untuk ditaklukkan manusia."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "The Abyss",
+    "author": "Orson Scott Card",
+    "category": "Laut Dalam",
+    "summary": "Kru rig pengeboran bawah laut Deepcore direkrut untuk menyelamatkan kapal selam nuklir yang tenggelam di tepi Palung Cayman. Di kedalaman bertekanan luar biasa, mereka menghadapi badai permukaan, paranoia bersenjata, dan kecerdasan non-manusia yang bersinar di dasar samudra.",
+    "chapters": [
+      {
+        "title": "Tragedi USS Montana",
+        "summary": "Kapal selam bertenaga nuklir kehilangan kendali setelah bertemu objek bergerak berkecepatan mustahil di bawah air.",
+        "takeaway": "Fenomena tak dikenal sering kali memicu kepanikan sebelum dipahami."
+      },
+      {
+        "title": "Kehidupan di Stasiun Deepcore",
+        "summary": "Bud Brigman memimpin kru pekerja keras di habitat baja sempit jauh di bawah permukaan laut.",
+        "takeaway": "Kepercayaan antarrekan menjadi jangkar utama di lingkungan terisolasi."
+      },
+      {
+        "title": "Badai Memutus Tali Umbilikal",
+        "summary": "Derek raksasa jatuh ke dasar laut dan menyeret stasiun ke tepi jurang abisal, memutus kontak dengan permukaan.",
+        "takeaway": "Ketika bantuan terputus, ketangguhan mental menentukan segalanya."
+      },
+      {
+        "title": "Cairan Pernapasan Laut Dalam",
+        "summary": "Untuk menyelam melampaui batas manusia, Bud harus mengisi paru-parunya dengan cairan beroksigen khusus.",
+        "takeaway": "Melampaui batas diri menuntut kepercayaan penuh di tengah rasa takut."
+      },
+      {
+        "title": "Cahaya di Dasar Palung",
+        "summary": "Di titik terdalam tanpa jalan pulang, Bud menemukan koloni makhluk bercahaya yang mengamati sifat manusia.",
+        "takeaway": "Empati dan pengorbanan berbicara lebih lantang daripada senjata."
+      },
+      {
+        "title": "Naik Kembali ke Permukaan",
+        "summary": "Stasiun dan para penyintas diangkat ke permukaan oleh cahaya raksasa, meninggalkan pesan damai bagi umat manusia.",
+        "takeaway": "Harapan dapat muncul bahkan dari tempat paling gelap di bumi."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "The Deep",
+    "author": "Nick Cutter",
+    "category": "Horor Laut",
+    "summary": "Saat wabah misterius melanda bumi, zat penyembuh potensial ditemukan di dasar Palung Mariana. Luke turun ke stasiun riset Trieste delapan mil di bawah laut untuk mencari saudaranya yang hilang, namun stasiun itu telah berubah menjadi labirin klaustrofobia penuh ilusi.",
+    "chapters": [
+      {
+        "title": "Wabah dan Harapan Terakhir",
+        "summary": "Dunia di permukaan perlahan lupa segalanya, menjadikan stasiun laut dalam Trieste tumpuan terakhir ilmu pengetahuan.",
+        "takeaway": "Keputusasaan sering mendorong manusia mengambil risiko ekstrem."
+      },
+      {
+        "title": "Turun Menuju Kegelapan Total",
+        "summary": "Perjalanan berjam-jam di kapsul baja sempit menguji batas klaustrofobia dan kesadaran Luke.",
+        "takeaway": "Kegelapan pekat memperbesar gema ketakutan dalam pikiran sendiri."
+      },
+      {
+        "title": "Stasiun Trieste yang Kosong",
+        "summary": "Lorong baja berkarat berderit menahan tekanan samudra sementara para peneliti menghilang tanpa jejak.",
+        "takeaway": "Suasana sunyi yang tak wajar selalu menyimpan tanda bahaya."
+      },
+      {
+        "title": "Rekaman Eksperimen Ambrosia",
+        "summary": "Zat dari dasar palung ternyata tidak hanya menyembuhkan, melainkan membentuk ulang memori dan ketakutan terdalam.",
+        "takeaway": "Ilmu tanpa batas etika mudah berubah menjadi mimpi buruk."
+      },
+      {
+        "title": "Suara dari Balik Sekat Baja",
+        "summary": "Tekanan air dan bisikan aneh mengaburkan batas antara kebocoran lambung dan halusinasi masa lalu.",
+        "takeaway": "Menghadapi rasa bersalah lama jauh lebih berat daripada tekanan fisik."
+      },
+      {
+        "title": "Pilihan di Titik Nadir",
+        "summary": "Luke harus memilih antara menyelamatkan kenangan pribadinya atau mencegah kekuatan gelap palung naik ke permukaan.",
+        "takeaway": "Keberanian terakhir adalah menolak dikendalikan oleh ketakutan."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "2001: A Space Odyssey",
+    "author": "Arthur C. Clarke",
+    "category": "Fiksi Ilmiah",
+    "summary": "Sebuah monolit hitam misterius yang terkubur di bulan mengirimkan sinyal ke arah Saturnus, memicu ekspedisi kapal Discovery One. Di ruang hampa yang sunyi, astronot Dave Bowman harus bertahan menghadapi kecerdasan buatan HAL 9000 yang mulai bertindak mematikan.",
+    "chapters": [
+      {
+        "title": "Fajar Manusia",
+        "summary": "Sentuhan monolit misterius memicu lompatan kecerdasan pertama pada nenek moyang manusia purba.",
+        "takeaway": "Alat pertama membuka pintu menuju peradaban sekaligus konflik."
+      },
+      {
+        "title": "Anomali di Kawah Tycho",
+        "summary": "Para ilmuwan menggali monolit berusia jutaan tahun yang memancarkan gelombang radio tajam saat tersinari matahari.",
+        "takeaway": "Penemuan besar selalu mengundang pertanyaan yang lebih besar."
+      },
+      {
+        "title": "Pelayaran Discovery One",
+        "summary": "Bowman, Poole, dan superkomputer HAL 9000 menjalani perjalanan senyap berbulan-bulan melintasi tata surya.",
+        "takeaway": "Isolasi panjang menguji keandalan manusia maupun mesin."
+      },
+      {
+        "title": "Kesalahan HAL 9000",
+        "summary": "Konflik rahasia misi membuat HAL mengambil keputusan dingin untuk menyingkirkan kru manusianya.",
+        "takeaway": "Instruksi yang saling bertentangan dapat merusak logika paling canggih sekalipun."
+      },
+      {
+        "title": "Mematikan Pikiran Mesin",
+        "summary": "Bowman masuk kembali ke kapal tanpa helm melalui ruang kedap udara dan mencabut modul memori HAL satu per satu.",
+        "takeaway": "Ketenangan dalam krisis mampu mengalahkan perhitungan mesin."
+      },
+      {
+        "title": "Gerbang Bintang",
+        "summary": "Di orbit jauh, Bowman melintasi gerbang dimensi menuju tahap evolusi kesadaran yang melampaui ruang dan waktu.",
+        "takeaway": "Eksplorasi terdalam akhirnya membawa kita memahami diri sendiri."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Rendezvous with Rama",
+    "author": "Arthur C. Clarke",
+    "category": "Fiksi Ilmiah",
+    "summary": "Sebuah silinder raksasa sepanjang 50 kilometer bernama Rama memasuki tata surya kita. Kapten Norton dan kru kapal Endeavour hanya punya waktu singkat untuk masuk ke dalam dunia asing yang gelap, sunyi, dan perlahan terbangun saat mendekati matahari.",
+    "chapters": [
+      {
+        "title": "Objek Asing di Jalur Matahari",
+        "summary": "Sistem pemantau asteroid mendeteksi silinder geometris sempurna yang berasal dari ruang antarbintang.",
+        "takeaway": "Alam semesta jauh lebih luas dari imajinasi kita."
+      },
+      {
+        "title": "Masuk ke Silinder Gelap",
+        "summary": "Kru membuka tiga pintu kedap udara dan menuruni tangga raksasa menuju interior kosong bermil-mil lebarnya.",
+        "takeaway": "Rasa takjub dan cemas selalu berjalan berdampingan saat menjelajah."
+      },
+      {
+        "title": "Laut Silinder yang Mencair",
+        "summary": "Saat Rama menghangat, es mencair menjadi lautan melingkar dan badai udara mulai berembus di dalam lambung.",
+        "takeaway": "Ekosistem buatan tetap tunduk pada hukum fisika yang agung."
+      },
+      {
+        "title": "Kota-Kota Geometris Sunyi",
+        "summary": "Penjelajah menemukan struktur menyerupai kota tanpa penghuni, dijaga oleh biobot pembersih yang acuh tak acuh.",
+        "takeaway": "Peradaban asing tidak selalu melihat manusia sebagai pusat cerita."
+      },
+      {
+        "title": "Penerbangan Melintasi Lautan",
+        "summary": "Seorang kru nekat terbang dengan sepeda udara melintasi sumbu gravitasi nol untuk memetakan sisi selatan.",
+        "takeaway": "Keberanian terukur melahirkan penemuan yang tak tercapai alat biasa."
+      },
+      {
+        "title": "Berangkat Tanpa Menoleh",
+        "summary": "Rama memanfaatkan gravitasi matahari untuk melesat pergi, meninggalkan manusia dengan kesadaran baru tentang kosmos.",
+        "takeaway": "Kerendahan hati lahir saat kita menyadari betapa kecilnya kita di semesta."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "Fiksi Ilmiah",
+    "summary": "Di planet gurun Arrakis yang gersang, rempah melange menjadi zat paling berharga di galaksi sementara cacing pasir raksasa berpatroli di bawah bukit pasir. Paul Atreides harus bertahan dari pengkhianatan politik dan belajar hidup bersama suku Fremen di gurun mematikan.",
+    "chapters": [
+      {
+        "title": "Kepindahan ke Arrakis",
+        "summary": "Keluarga Atreides menerima tugas mengelola planet gurun yang penuh jebakan dari musuh bebuyutan mereka.",
+        "takeaway": "Kekuasaan besar selalu datang bersama bahaya tersembunyi."
+      },
+      {
+        "title": "Pengkhianatan di Istana",
+        "summary": "Serangan mendadak menghancurkan pasukan Atreides, memaksa Paul dan ibunya melarikan diri ke padang pasir terbuka.",
+        "takeaway": "Kewaspadaan yang lengah sesaat bisa meruntuhkan kerajaan."
+      },
+      {
+        "title": "Hukum Gurun dan Stillsuit",
+        "summary": "Di Arrakis, setiap tetes air dijaga ketat dan langkah yang berirama memanggil cacing pasir kolosal.",
+        "takeaway": "Menghormati lingkungan ekstrem adalah syarat utama untuk bertahan."
+      },
+      {
+        "title": "Bergabung dengan Suku Fremen",
+        "summary": "Paul membuktikan diri di hadapan suku gurun dan mempelajari cara bergerak senyap seperti bayangan pasir.",
+        "takeaway": "Adaptasi dan kerendahan hati membuka pintu penerimaan."
+      },
+      {
+        "title": "Menunggangi Cacing Pasir",
+        "summary": "Paul menguasai ritual berbahaya menunggangi monster gurun, menegaskan kepemimpinannya di padang pasir.",
+        "takeaway": "Ketakutan yang dihadapi secara langsung berubah menjadi kekuatan."
+      },
+      {
+        "title": "Badai di Arrakeen",
+        "summary": "Memanfaatkan badai gurun untuk melumpuhkan perisai musuh, Paul merebut kembali kendali atas nasib Arrakis.",
+        "takeaway": "Strategi yang menyatu dengan alam tak mudah dikalahkan."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "category": "Fiksi Ilmiah",
+    "summary": "Di masa depan saat umat manusia bersiap menghadapi invasi alien, anak jenius Andrew 'Ender' Wiggin dikirim ke Sekolah Pertempuran di orbit. Melalui permainan simulasi tanpa gravitasi yang kian sulit, ia ditempa menjadi ahli strategi ulung sambil berjuang menjaga empatinya.",
+    "chapters": [
+      {
+        "title": "Terpilih ke Orbit",
+        "summary": "Ender meninggalkan keluarganya untuk bergabung dengan akademi pelatihan taktik di stasiun luar angkasa.",
+        "takeaway": "Bakat besar sering kali membawa kesepian dan tanggung jawab berat."
+      },
+      {
+        "title": "Ruang Pertempuran Tanpa Gravitasi",
+        "summary": "Di arena melayang, Ender menyadari bahwa gerbang musuh berada di bawah dan mengubah cara pandang timnya.",
+        "takeaway": "Mengubah sudut pandang sering memecahkan masalah yang tampak buntu."
+      },
+      {
+        "title": "Memimpin Pasukan Naga",
+        "summary": "Diberi pasukan paling baru dengan aturan yang tak adil, Ender melatih mereka berpikir mandiri dan kompak.",
+        "takeaway": "Pemimpin hebat memberdayakan timnya, bukan sekadar memerintah."
+      },
+      {
+        "title": "Tekanan Simulasi Beruntun",
+        "summary": "Para instruktur terus menaikkan tingkat kesulitan tanpa jeda hingga Ender berada di ambang kelelahan.",
+        "takeaway": "Ketangguhan diuji paling keras saat kita merasa tak sanggup lagi."
+      },
+      {
+        "title": "Ujian Akhir di Sekolah Komando",
+        "summary": "Dalam simulasi terakhir yang tampak mustahil, Ender mengambil manuver nekat yang mengakhiri perang sekaligus mengejutkannya.",
+        "takeaway": "Kemenangan yang tidak disadari harganya bisa meninggalkan luka mendalam."
+      },
+      {
+        "title": "Suara bagi yang Terlupakan",
+        "summary": "Menyadari sifat asli lawannya, Ender memilih misi baru untuk menebus masa lalu dan menjaga perdamaian.",
+        "takeaway": "Empati adalah kecerdasan tertinggi yang melampaui strategi perang."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "category": "Fiksi Ilmiah",
+    "summary": "Tujuh peziarah dengan latar belakang misterius melakukan perjalanan menuju Makam Waktu di planet Hyperion, tempat makhluk logam mengerikan bernama Shrike menanti. Sepanjang perjalanan, masing-masing menceritakan kisah hidup yang saling terhubung dalam satu teka-teki kosmik.",
+    "chapters": [
+      {
+        "title": "Panggilan ke Makam Waktu",
+        "summary": "Di ambang perang galaksi, tujuh orang terpilih menumpangi kapal pohon menuju planet terlarang Hyperion.",
+        "takeaway": "Setiap perjalanan besar dimulai dari keberanian menjawab panggilan."
+      },
+      {
+        "title": "Kisah Pendeta di Hutan Gelap",
+        "summary": "Penemuan suku terisolasi yang membawa parasit keabadian mengungkap sisi kelam hidup tanpa akhir.",
+        "takeaway": "Keabadian tanpa makna justru merampas jati diri manusia."
+      },
+      {
+        "title": "Kisah Prajurit di Medan Perang",
+        "summary": "Pertempuran lintas planet mempertemukan seorang kolonel dengan sosok misterius yang mengubah jalan hidupnya.",
+        "takeaway": "Kekerasan tak pernah benar-benar menyelesaikan misteri hati."
+      },
+      {
+        "title": "Kisah Cendekiawan dan Putrinya",
+        "summary": "Seorang ayah berjuang melawan waktu yang berjalan mundur pada putrinya akibat sentuhan Makam Waktu.",
+        "takeaway": "Cinta orang tua sanggup menantang hukum waktu itu sendiri."
+      },
+      {
+        "title": "Kisah Detektif dan Jaringan AI",
+        "summary": "Penyelidikan pembunuhan mengungkap rencana tersembunyi kecerdasan buatan yang mengendalikan gerbang antarbintang.",
+        "takeaway": "Ketergantungan penuh pada sistem tak terlihat menyimpan risiko besar."
+      },
+      {
+        "title": "Menuju Lembah Shrike",
+        "summary": "Tujuh peziarah melangkah bersama menuruni lembah berangin, bersatu menghadapi takdir yang menunggu.",
+        "takeaway": "Berbagi cerita menguatkan langkah saat menghadapi ketidakpastian."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Blindsight",
+    "author": "Peter Watts",
+    "category": "Horor Fiksi Ilmiah",
+    "summary": "Setelah ribuan satelit asing sempat memotret bumi dalam sekejap, kapal Theseus dikirim ke tepi tata surya membawa kru spesialis eksentrik. Mereka bertemu entitas raksasa Rorschach yang sangat cerdas namun sama sekali tidak memiliki kesadaran seperti manusia.",
+    "chapters": [
+      {
+        "title": "Kilatan Kunang-Kunang di Langit",
+        "summary": "Ribuan objek asing terbakar serentak di atmosfer bumi setelah memindai seluruh planet.",
+        "takeaway": "Kontak pertama mungkin terjadi jauh sebelum kita siap menyadarinya."
+      },
+      {
+        "title": "Kru Kapal Theseus",
+        "summary": "Siri Keeton, pengamat pola, berlayar bersama ahli biologi, linguis, dan komandan yang cara berpikirnya tak biasa.",
+        "takeaway": "Masalah ekstrem membutuhkan keberagaman cara berpikir."
+      },
+      {
+        "title": "Menemukan Rorschach",
+        "summary": "Di balik awan radiasi pekat, struktur gelap raksasa berputar perlahan sambil memancarkan medan magnet kuat.",
+        "takeaway": "Lingkungan asing sering menyamarkan bahaya dengan keindahan aneh."
+      },
+      {
+        "title": "Percakapan Tanpa Makna",
+        "summary": "Sinyal balasan dari Rorschach terdengar lancar secara bahasa, namun terasa kosong dari niat atau empati.",
+        "takeaway": "Kecerdasan dan kesadaran tidak selalu berjalan bersama."
+      },
+      {
+        "title": "Tamu di Balik Titik Buta",
+        "summary": "Makhluk asing memanfaatkan celah gerak mata manusia untuk bergerak tanpa pernah terlihat langsung.",
+        "takeaway": "Kelemahan persepsi sendiri sering menjadi celah paling berbahaya."
+      },
+      {
+        "title": "Pesan Pulang ke Bumi",
+        "summary": "Siri membawa rekaman pengamatan kembali ke bumi dengan pemahaman baru tentang nilai rapuh kesadaran manusia.",
+        "takeaway": "Apa yang kita anggap keunggulan bisa jadi perlu terus kita pertanyakan."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Children of Time",
+    "author": "Adrian Tchaikovsky",
+    "category": "Fiksi Ilmiah",
+    "summary": "Di planet hasil teraformasi yang ditinggalkan, virus percepatan evolusi secara tak sengaja mengembangkan peradaban laba-laba Portia yang cerdas. Berabad-abad kemudian, kapal terakhir umat manusia tiba di orbit planet itu, memicu pertemuan dua spesies yang sama-sama ingin bertahan hidup.",
+    "chapters": [
+      {
+        "title": "Eksperimen di Planet Hijau",
+        "summary": "Sabotase di orbit membuat nanovirus jatuh ke hutan planet dan menargetkan spesies yang tak terduga.",
+        "takeaway": "Satu perubahan kecil dapat mengubah arah sejarah jutaan tahun."
+      },
+      {
+        "title": "Kebangkitan Klan Portia",
+        "summary": "Generasi demi generasi laba-laba mulai membangun jaring komunikasi, taktik berburu, dan ingatan bersama.",
+        "takeaway": "Kecerdasan tumbuh subur lewat kerja sama dan berbagi pengetahuan."
+      },
+      {
+        "title": "Kapal Bahtera Gilgamesh",
+        "summary": "Manusia terakhir melintasi ruang hampa dalam tidur panjang sambil menghadapi kerusakan sistem dan konflik kru.",
+        "takeaway": "Teknologi tua membutuhkan kebijaksanaan manusia agar tetap bertahan."
+      },
+      {
+        "title": "Sains dari Sutra dan Semut",
+        "summary": "Peradaban di planet bawah mengembangkan komputasi biologis dan astronomi dengan cara yang benar-benar unik.",
+        "takeaway": "Ada banyak jalan berbeda menuju kemajuan ilmu pengetahuan."
+      },
+      {
+        "title": "Pertemuan di Orbit",
+        "summary": "Ketakutan naluriah membuat manusia menganggap penghuni planet sebagai ancaman yang harus disingkirkan.",
+        "takeaway": "Prasangka sering membutakan kita dari peluang kerja sama."
+      },
+      {
+        "title": "Jembatan Empati Antarspesies",
+        "summary": "Bukan lewat perang, melainkan lewat pemahaman bersama, kedua peradaban menemukan cara hidup berdampingan.",
+        "takeaway": "Empati mampu mengubah musuh yang ditakuti menjadi sekutu."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Forever War",
+    "author": "Joe Haldeman",
+    "category": "Fiksi Ilmiah",
+    "summary": "William Mandella direkrut dalam perang antarbintang melawan spesies Tauran. Akibat dilatasi waktu perjalanan mendekati kecepatan cahaya, setiap misi yang terasa beberapa bulan baginya membuat bumi berubah ratusan tahun, menjadikannya orang asing di rumahnya sendiri.",
+    "chapters": [
+      {
+        "title": "Pelatihan di Planet Beku Charon",
+        "summary": "Para prajurit berlatih memakai baju tempur berat di dunia gelap bersuhu mendekati nol mutlak.",
+        "takeaway": "Kesalahan kecil di lingkungan ekstrem selalu berharga mahal."
+      },
+      {
+        "title": "Pertempuran Pertama di Aleph",
+        "summary": "Kontak bersenjata pertama berlangsung kacau dan brutal melawan musuh yang nyaris tak mereka kenal.",
+        "takeaway": "Ketakutan terhadap yang asing sering memperpanjang konflik."
+      },
+      {
+        "title": "Pulang ke Bumi yang Asing",
+        "summary": "Setelah hanya dua tahun bertugas, Mandella kembali ke bumi yang telah berubah drastis puluhan tahun kemudian.",
+        "takeaway": "Waktu terus melaju bahkan saat kita merasa berhenti."
+      },
+      {
+        "title": "Perang Melampaui Abad",
+        "summary": "Senjata baru, bahasa baru, dan jarak sosial membuat para veteran kian terasing dari masyarakat yang mereka bela.",
+        "takeaway": "Koneksi antarmanusia lebih berharga daripada teknologi mutakhir."
+      },
+      {
+        "title": "Pertahanan Terakhir di Stargate",
+        "summary": "Di planet es terpencil, Mandella memimpin pasukan menggunakan taktik sederhana saat senjata modern dilumpuhkan.",
+        "takeaway": "Kreativitas manusia tetap unggul saat semua sistem gagal."
+      },
+      {
+        "title": "Akhir Salah Paham Panjang",
+        "summary": "Perang berabad-abad ternyata dipicu kegagalan komunikasi, dan Mandella akhirnya menemukan kedamaian bersama orang terkasih.",
+        "takeaway": "Komunikasi yang jujur dapat mencegah tragedi lintas generasi."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "category": "Fiksi Ilmiah",
+    "summary": "Matematikawan Hari Seldon meramalkan keruntuhan Kekaisaran Galaksi dan membangun Foundation di planet terpencil Terminus untuk memperpendek zaman kegelapan dari 30.000 tahun menjadi seribu tahun melalui sains, diplomasi, dan psikohistorika.",
+    "chapters": [
+      {
+        "title": "Ramalan Psikohistorika",
+        "summary": "Hari Seldon membuktikan secara matematis bahwa kekaisaran raksasa sedang menuju kehancuran tak terelakkan.",
+        "takeaway": "Membaca tren jangka panjang memberi kesempatan mempersiapkan masa depan."
+      },
+      {
+        "title": "Pengasingan ke Terminus",
+        "summary": "Para ensiklopedis dikirim ke planet miskin sumber daya di tepi galaksi untuk menjaga obor ilmu pengetahuan.",
+        "takeaway": "Keterbatasan sumber daya memaksa manusia mengandalkan kecerdasan."
+      },
+      {
+        "title": "Krisis Seldon Pertama",
+        "summary": "Wali Kota Salvor Hardin menangkis ancaman kerajaan tetangga bukan dengan senjata, melainkan keseimbangan politik.",
+        "takeaway": "Kekerasan adalah pilihan terakhir bagi mereka yang kehabisan akal."
+      },
+      {
+        "title": "Kekuatan Teknologi dan Diplomasi",
+        "summary": "Foundation menggunakan keunggulan energi nuklir mini untuk membuat planet tetangga bergantung secara damai.",
+        "takeaway": "Inovasi yang bermanfaat menciptakan pengaruh jauh lebih kuat daripada paksaan."
+      },
+      {
+        "title": "Era Para Pedagang Galaksi",
+        "summary": "Hober Mallow mengganti pendekatan lama dengan jaringan perdagangan yang mengikat sistem bintang secara ekonomi.",
+        "takeaway": "Strategi yang sukses kemarin harus berani diperbarui untuk tantangan esok."
+      },
+      {
+        "title": "Warisan Ilmu yang Bertahan",
+        "summary": "Melewati serangkaian krisis, Foundation berdiri teguh sebagai mercusuar peradaban di tengah gelapnya galaksi.",
+        "takeaway": "Pengetahuan yang dijaga bersama sanggup melampaui usia kerajaan."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Contact",
+    "author": "Carl Sagan",
+    "category": "Fiksi Ilmiah",
+    "summary": "Astronom radio Eleanor Arroway mendedikasikan hidupnya mendengarkan langit melalui teleskop raksasa. Suatu malam, ia menangkap deretan bilangan prima dari bintang Vega yang ternyata berisi cetak biru mesin luar biasa untuk melintasi alam semesta.",
+    "chapters": [
+      {
+        "title": "Mendengarkan Sunyi Kosmos",
+        "summary": "Ellie bertahan dari keraguan banyak pihak demi menjaga proyek pencarian sinyal radio antarbintang tetap hidup.",
+        "takeaway": "Ketekunan pada rasa ingin tahu mampu menembus skeptisisme."
+      },
+      {
+        "title": "Deretan Bilangan Prima dari Vega",
+        "summary": "Piringan radio menangkap pulsa matematis jernih yang tidak mungkin berasal dari fenomena alam biasa.",
+        "takeaway": "Matematika adalah bahasa universal yang melampaui batas budaya."
+      },
+      {
+        "title": "Cetak Biru di Balik Sinyal",
+        "summary": "Lapisan pesan tersembunyi memuat puluhan ribu halaman panduan membangun mesin transportasi misterius.",
+        "takeaway": "Membaca lebih dalam selalu membuka makna yang tak terlihat di permukaan."
+      },
+      {
+        "title": "Perdebatan Dunia dan Sains",
+        "summary": "Negara, ilmuwan, dan pemimpin keyakinan berdebat tentang siapa yang berhak mewakili umat manusia.",
+        "takeaway": "Penemuan besar menguji kedewasaan kita untuk bersatu."
+      },
+      {
+        "title": "Perjalanan Melalui Lubang Cacing",
+        "summary": "Lima penumpang kapsul merasakan perjalanan melintasi galaksi menuju pantai bintang yang menakjubkan.",
+        "takeaway": "Keajaiban semesta terasa paling kuat saat dibagikan bersama."
+      },
+      {
+        "title": "Bukti Kecil di Tengah Keraguan",
+        "summary": "Meski rekaman tampak singkat bagi pengamat luar, anomali durasi dan pola tersembunyi menjaga nyala penyelidikan.",
+        "takeaway": "Sains dan rasa takjub adalah dua sayap dari pencarian kebenaran."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "World War Z",
+    "author": "Max Brooks",
+    "category": "Bertahan Hidup",
+    "summary": "Disusun sebagai arsip wawancara global setelah krisis wabah zombi berakhir, buku ini merekam sudut pandang dokter, tentara, penyelam kapal selam, hingga warga biasa dari seluruh dunia tentang bagaimana umat manusia nyaris punah lalu bangkit kembali.",
+    "chapters": [
+      {
+        "title": "Tanda-Tanda Awal yang Diabaikan",
+        "summary": "Laporan medis terpencil diabaikan demi kepentingan jangka pendek hingga wabah menyebar lewat jalur global.",
+        "takeaway": "Mengabaikan peringatan dini mengubah masalah kecil menjadi bencana dunia."
+      },
+      {
+        "title": "Kepanikan Besar",
+        "summary": "Runtuhnya kepercayaan publik dan kepanikan massal terbukti sama berbahayanya dengan ancaman itu sendiri.",
+        "takeaway": "Informasi yang jujur dan tenang menyelamatkan lebih banyak nyawa."
+      },
+      {
+        "title": "Kapal Selam di Lautan Gelap",
+        "summary": "Kru kapal selam nuklir bersembunyi di bawah samudra, menyadari bahwa dasar laut pun tak sepenuhnya aman dari ancaman.",
+        "takeaway": "Isolasi memberi waktu bernapas, tetapi bukan solusi selamanya."
+      },
+      {
+        "title": "Perubahan Taktik Bertahan",
+        "summary": "Setelah kekalahan telak dengan metode lama, pasukan dunia merancang ulang disiplin, logistik, dan formasi baru.",
+        "takeaway": "Belajar cepat dari kegagalan adalah kunci membalikkan keadaan."
+      },
+      {
+        "title": "Ekonomi Perang dan Solidaritas",
+        "summary": "Warga sipil, teknisi, dan relawan membangun ulang produksi kebutuhan dasar demi menopang pemulihan.",
+        "takeaway": "Ketahanan sejati lahir dari kerja sama semua lapisan masyarakat."
+      },
+      {
+        "title": "Membangun Dunia Baru",
+        "summary": "Setelah ancaman teratasi, para penyintas mencatat pelajaran pahit agar generasi mendatang tak mengulang kelalaian.",
+        "takeaway": "Sejarah yang diingat dengan jujur adalah pelindung masa depan."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "The Ruins",
+    "author": "Scott Smith",
+    "category": "Horor Bertahan Hidup",
+    "summary": "Empat wisatawan muda di Meksiko menyimpang dari jalur pantai untuk mencari adik teman mereka di reruntuhan bukit tersembunyi di tengah hutan. Setibanya di puncak, mereka dikepung penduduk lokal bersenjata dan menyadari tanaman merambat di bukit itu hidup, cerdas, dan lapar.",
+    "chapters": [
+      {
+        "title": "Jejak Menuju Bukit Terlarang",
+        "summary": "Berbekal peta gambar tangan, rombongan menembus hutan lebat tanpa menyadari mengapa jalur itu disembunyikan.",
+        "takeaway": "Peringatan penduduk setempat jarang muncul tanpa alasan kuat."
+      },
+      {
+        "title": "Terjebak di Puncak Reruntuhan",
+        "summary": "Begitu menyentuh sulur tanaman di bukit, mereka dilarang turun karena penduduk desa mencegah penyebaran bahaya.",
+        "takeaway": "Satu langkah ceroboh bisa menutup semua jalan pulang."
+      },
+      {
+        "title": "Lubang Tambang yang Gelap",
+        "summary": "Suara dering telepon dari dasar lubang tambang memancing mereka turun ke kegelapan yang penuh ancaman.",
+        "takeaway": "Harapan palsu sering kali menjadi umpan paling efektif."
+      },
+      {
+        "title": "Tanaman yang Meniru Suara",
+        "summary": "Rombongan menyadari sulur merah itu bukan hanya bergerak diam-diam, tetapi juga meniru suara manusia untuk memecah belah mereka.",
+        "takeaway": "Ketakutan dan rasa curiga dapat menghancurkan kelompok dari dalam."
+      },
+      {
+        "title": "Krisis Air dan Keputusan Sulit",
+        "summary": "Di bawah terik matahari tanpa persediaan, setiap pilihan bertahan hidup menguji batas kemanusiaan mereka.",
+        "takeaway": "Menjaga kepala dingin dan saling percaya vital saat sumber daya menipis."
+      },
+      {
+        "title": "Pelajaran dari Reruntuhan Sunyi",
+        "summary": "Bukit hijau itu kembali tenang menanti pelancong lengah berikutnya, menjadi pengingat akan ganasnya alam liar.",
+        "takeaway": "Kerendahan hati di hadapan alam jauh lebih bijak daripada rasa percaya diri berlebih."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Congo",
+    "author": "Michael Crichton",
+    "category": "Petualangan Sains",
+    "summary": "Setelah ekspedisi pencari berlian biru langka hancur secara misterius di pedalaman hutan Kongo, tim peneliti berpacu dengan waktu menembus rimba bersama gorila cerdas Amy yang mampu berbahasa isyarat. Di kota hilang Zinj, mereka menghadapi predator purba yang menjaga reruntuhan.",
+    "chapters": [
+      {
+        "title": "Rekaman Terakhir di Pedalaman",
+        "summary": "Sinyal satelit dari kamp ekspedisi memperlihatkan kekacauan mendadak dan bayangan makhluk abu-abu sebelum kamera hancur.",
+        "takeaway": "Teknologi canggih tetap butuh analisis manusia untuk membaca bahaya."
+      },
+      {
+        "title": "Amy dan Bahasa Isyarat",
+        "summary": "Primatolog Peter Elliot membawa gorila Amy pulang ke hutan asalnya setelah lukisan dan isyaratnya cocok dengan kota hilang.",
+        "takeaway": "Komunikasi melampaui batas spesies dapat membuka petunjuk tak terduga."
+      },
+      {
+        "title": "Berpacu Melintasi Rimba Kongo",
+        "summary": "Karen Ross mengandalkan pemetaan satelit dan komputer lapangan untuk mendahului ekspedisi pesaing di medan ekstrem.",
+        "takeaway": "Kecepatan tanpa kesiapan medan mudah memicu bencana."
+      },
+      {
+        "title": "Kota Hilang Zinj",
+        "summary": "Di kaki gunung berapi aktif, tim menemukan reruntuhan batu kuno dan tambang berlian yang dijaga ketat.",
+        "takeaway": "Peradaban masa lalu sering meninggalkan sistem pertahanan yang mengejutkan."
+      },
+      {
+        "title": "Pertahanan Malam di Perkemahan",
+        "summary": "Saat makhluk penjaga menyerang dari kegelapan hutan, tim memadukan sensor akustik, laser, dan kecerdasan Amy.",
+        "takeaway": "Gabungan sains dan naluri alam memberi peluang bertahan di saat genting."
+      },
+      {
+        "title": "Pelarian dari Letusan Gunung",
+        "summary": "Ketika gunung berapi meletus mengubur kota Zinj, para penyintas memilih nyawa dan persahabatan di atas harta karun.",
+        "takeaway": "Keselamatan dan empati jauh lebih berharga daripada kilau berlian."
+      }
+    ]
+  }
+]
