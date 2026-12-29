@@ -316,10 +316,24 @@ function showEndModal(res: RunResult) {
   }
   syncTitleStats();
 
-  const heading = res.won ? "Penyelaman Tuntas!" : "Lambung Retak di Palung";
-  const sub = res.won
-    ? "Semua data Kotak Hitam berhasil diamankan sebelum tekanan abisal menelan kapal selam."
-    : "Tekanan palung terlalu berat kali ini — satu buku penghibur tetap berhasil diselamatkan ke Pustaka Nadir.";
+  const freeWin = res.won && res.mode === "bebas";
+  const heading = freeWin
+    ? "Penyelaman Bebas Tuntas!"
+    : res.won
+      ? "Penyelaman Tuntas!"
+      : "Lambung Retak di Palung";
+  const freeText =
+    (res.depthM >= 3000
+      ? "Kamu mencapai dasar 3000m."
+      : `Penjelajahan selesai di kedalaman ${res.depthM}m.`) +
+    (res.beaconsFound > 0
+      ? ` Kamu mengumpulkan ${res.beaconsFound}/5 Kotak Hitam.`
+      : "");
+  const sub = freeWin
+    ? freeText
+    : res.won
+      ? "Semua data Kotak Hitam berhasil diamankan sebelum tekanan abisal menelan kapal selam."
+      : "Tekanan palung terlalu berat kali ini — satu buku penghibur tetap berhasil diselamatkan ke Pustaka Nadir.";
 
   overlay.innerHTML = `
     <div class="end-wrap">
